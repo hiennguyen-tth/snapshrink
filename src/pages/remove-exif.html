@@ -1,0 +1,30 @@
+<!--{"title":"Remove EXIF Data Online — Strip GPS & Photo Metadata Free | SnapShrink","description":"Remove EXIF metadata such as GPS location, camera model and date from photos before sharing. See what each photo contains. Works in your browser — nothing is uploaded.","h1":"Remove EXIF data from photos","short":"Remove EXIF","category":"edit","badge":"EXIF","order":31,"blurb":"Strip GPS location and camera details before sharing.",
+"lead":"See what hidden metadata your photos carry — like GPS location, camera model and capture time — and get clean copies without it. Your photos never leave your device.",
+"preset":{"out":"same","q":92,"colors":0,"exif":true,"suffix":"-clean","hint":"JPG, PNG, WebP, HEIC — metadata is shown for JPG files"},
+"related":["heic-to-jpg","compress-jpeg","resize-image","png-to-jpg","jpg-to-webp","index"],
+"faq":[["What is EXIF data?","EXIF (Exchangeable Image File Format) is metadata that cameras and phones write into photo files: camera make and model, lens and exposure settings, date and time, the orientation of the shot, and often GPS coordinates of where it was taken. Editing software may add its name and edit history as well."],
+["How does this tool remove metadata?","It decodes the image to plain pixels and encodes a brand-new file from them. Only pixel data is written, so EXIF, GPS, XMP and IPTC blocks and embedded thumbnails are all left behind. The orientation is applied to the pixels first, so the photo still appears the right way up."],
+["Does removing EXIF reduce quality?","For JPG and WebP the image is re-encoded, which is a lossy step; at the default quality of 92 the difference is not visible. PNG output is lossless. Lower the quality slider if you also want a smaller file."],
+["Do social networks remove EXIF automatically?","Many large platforms strip location metadata from publicly displayed images, but practices differ and can change. Sending photos as files by email, cloud storage links, chat apps' 'send as document' options or uploading to forums and marketplaces often keeps the original metadata. Removing it yourself is the reliable approach."]]}-->
+<section class="article reveal">
+<h2>What your photos may reveal</h2>
+<p>Every time a phone or camera takes a picture it records information alongside the pixels. Most of it is harmless — exposure time, ISO, focal length — but some of it is personal:</p>
+<ul>
+<li><strong>GPS coordinates</strong> precise enough to pinpoint a house, a school or a daily route, if location services were on for the camera.</li>
+<li><strong>Date and time</strong> of capture, down to the second.</li>
+<li><strong>Device make and model</strong>, and with some cameras a serial number.</li>
+<li><strong>Software and edit history</strong> from apps that touched the file.</li>
+<li><strong>An embedded thumbnail</strong> that, in some editors, could still show the original image before cropping.</li>
+</ul>
+<p>When you drop a JPG here, SnapShrink reads its EXIF block and lists what it found — camera, model, date, software and whether a GPS location is present — so you can see what you would have shared.</p>
+
+<h2>How the removal works</h2>
+<p>Rather than trying to delete individual tags (and risking leftovers in vendor-specific blocks), the image is decoded to raw pixels and written out as a completely new file. A fresh JPG, PNG or WebP produced this way contains only the image itself; there is no EXIF, GPS, XMP or IPTC data in it. Because many photos are stored sideways with an orientation tag telling viewers to rotate them, the rotation is applied to the pixels before saving, so the clean copy looks the same as the original.</p>
+<div class="callout"><p><strong>Honest limits:</strong> re-encoding a JPG or WebP is lossy, but at quality 92 the change is invisible in practice. The tool cannot remove information that is <em>visible in the picture</em> — street signs, faces, reflections, screens or documents in the background. Check the image itself before sharing it.</p></div>
+
+<h2>Removing metadata on your phone</h2>
+<p>On iPhone, the share sheet has an <em>Options</em> button at the top where you can switch off <em>Location</em> before sending. On Android, many gallery apps offer a similar “remove location data” toggle when sharing. These options remove location but typically leave other metadata; this tool removes everything. To stop recording location in the first place, disable location access for the Camera app in your phone's privacy settings.</p>
+
+<h2>When to keep metadata</h2>
+<p>Metadata is useful for your own archive: it sorts photos by date, places them on a map and records camera settings. Keep your originals untouched, and strip metadata from the copies you share publicly — on marketplaces, forums, dating profiles, or when sending photos to people you do not know well.</p>
+</section>

@@ -1,0 +1,36 @@
+<!--{"title":"Compress JPEG Online — Reduce JPG File Size Free, No Upload | SnapShrink","description":"Compress JPEG and JPG photos in your browser. Choose the quality, resize, strip EXIF and batch-download as ZIP. Free, fast and private — files are never uploaded.","h1":"Compress JPEG images","short":"Compress JPEG","category":"compress","badge":"JPG","order":10,"blurb":"Shrink photos with a quality slider and live preview.",
+"lead":"Reduce the file size of JPG photos while keeping them sharp. Set the quality, compare before and after, and download — all on your device.",
+"preset":{"out":"jpeg","q":75,"accept":"image/*,.heic,.heif","hint":"JPG, JPEG — also accepts PNG, WebP and HEIC"},
+"related":["compress-png","compress-webp","jpg-to-webp","resize-image","remove-exif","heic-to-jpg"],
+"faq":[["Does compressing a JPEG reduce its quality?","Technically yes — JPEG is a lossy format, so every re-encode discards some information. In practice, quality 70–85 removes detail your eye does not notice at normal viewing size. Use the before/after slider and zoom into edges and skies to check before you download."],
+["Why did my JPEG get bigger after compression?","If the original was already saved at a low quality (for example after passing through WhatsApp, Facebook or a CMS), re-encoding at a higher quality setting can produce a larger file. Lower the quality slider below the original's level, or keep the original — SnapShrink warns you when this happens."],
+["What is the best JPEG quality for websites?","For most photos on the web, quality 70–80 combined with resizing to the largest size the layout displays (often 1200–2000 pixels wide) gives a good balance. Hero images on high-density screens can use 2x the CSS width at quality 60–70."],
+["Can I compress a JPEG to a specific size like 100 KB or 200 KB?","Lower the quality and, more importantly, the pixel dimensions until the result fits. As a rough guide, a 1600 px wide photo at quality 70 often lands between 150 and 350 KB depending on how much detail it contains. The size updates live, so you can adjust until you are under the limit."]]}-->
+<section class="article reveal">
+<h2>How JPEG compression works</h2>
+<p>JPEG splits a photo into small 8×8-pixel blocks and describes each block as a mix of smooth patterns (a discrete cosine transform). The <strong>quality</strong> setting controls how precisely those patterns are stored: high values keep fine texture, low values round it off. Because most of a photograph is smooth gradients and soft texture, a large share of the data can be dropped before anyone can see a difference. That is why a 5 MB phone photo can often become a few hundred kilobytes and still look the same on screen.</p>
+<p>The encoder also stores colour at a lower resolution than brightness (chroma subsampling), because human vision is far more sensitive to light and dark than to colour detail. This saves a lot of space on photos but can make thin red or blue lines and coloured text look slightly blurry — one reason JPEG is a poor choice for screenshots.</p>
+
+<h2>Choosing the right quality</h2>
+<table>
+<thead><tr><th>Quality</th><th>Typical use</th><th>What to watch for</th></tr></thead>
+<tbody>
+<tr><td>85–95</td><td>Prints, archives, images you will edit again</td><td>Files stay fairly large; little visible gain above ~90</td></tr>
+<tr><td>70–84</td><td>Websites, email, sharing, uploads with size limits</td><td>The usual sweet spot — artefacts are rarely visible</td></tr>
+<tr><td>50–69</td><td>Thumbnails, previews, very tight limits</td><td>Blockiness in skies and smudged fine detail</td></tr>
+<tr><td>below 50</td><td>Placeholders only</td><td>Visible 8×8 blocks and colour banding</td></tr>
+</tbody>
+</table>
+<p>Resizing is often more effective than lowering quality. Halving the width and height leaves a quarter of the pixels, which usually cuts the file size far more than dropping the quality from 80 to 60 — and looks better. Open <em>Resize &amp; metadata</em> above to set a maximum width or height.</p>
+
+<h2>Tips for the smallest good-looking JPEGs</h2>
+<ul>
+<li><strong>Start from the best original you have.</strong> Every JPEG save loses a little more information; compressing a copy of a copy compounds the damage.</li>
+<li><strong>Check the areas that suffer first:</strong> clear skies (banding), text and sharp edges (ringing), and faces (smoothing). The before/after slider makes this quick.</li>
+<li><strong>Strip metadata when sharing.</strong> Phone photos can carry GPS coordinates and camera details. Re-encoding removes them unless you tick <em>Keep EXIF metadata</em>.</li>
+<li><strong>Consider WebP for websites.</strong> At similar visual quality, WebP is typically smaller than JPEG and is supported by all current browsers. Try <a href="/jpg-to-webp/">JPG to WebP</a>.</li>
+</ul>
+
+<h2>What happens to your photo</h2>
+<p>When you drop a file, your browser decodes it, applies the rotation stored in the EXIF orientation tag so the picture stays upright, optionally resizes it, and encodes a new JPEG with the quality you selected. Transparent areas in PNG or WebP inputs are filled with white, since JPEG has no transparency. Nothing is sent over the network: the result is created in memory and offered as a download link.</p>
+</section>

@@ -1,0 +1,28 @@
+<!--{"title":"JPG to PNG Converter — Convert JPEG to PNG Online Free | SnapShrink","description":"Convert JPG and JPEG images to lossless PNG in your browser. Batch conversion, optional resize, ZIP download. Free and private — your images are not uploaded.","h1":"Convert JPG to PNG","short":"JPG to PNG","category":"convert","badge":"JPG→PNG","order":22,"blurb":"Lossless PNG copies for editing and design tools.",
+"lead":"Convert JPEG photos and images to lossless PNG for editing, design software or upload forms that require PNG — without sending them anywhere.",
+"preset":{"out":"png","q":90,"colors":0,"hint":"JPG, JPEG — also accepts WebP, HEIC, GIF and BMP"},
+"related":["png-to-jpg","compress-png","jpg-to-webp","webp-to-png","compress-jpeg","resize-image"],
+"faq":[["Does converting JPG to PNG improve quality?","No. Converting cannot restore detail that JPEG compression already removed. The PNG is an exact, lossless copy of the JPG as it is now, so further edits and saves will not degrade it any more."],
+["Why is my PNG much larger than the JPG?","PNG stores pixels losslessly, while JPEG discards detail to save space. A photo as PNG is commonly several times larger than the JPG. If size matters, choose a palette option (256 colours) in the PNG colours menu, or keep the JPG."],
+["Can I make the background transparent?","Converting does not remove a background: a JPG has no transparency, so the PNG starts fully opaque. You need an editor or background-removal tool to cut out the subject; saving as PNG then preserves that transparency."],
+["Is the conversion lossless?","Yes, with the default 'Lossless' PNG colour setting every pixel of the decoded JPG is preserved exactly. Resizing, if you enable it, naturally changes the pixels."]]}-->
+<section class="article reveal">
+<h2>Why convert a JPG to PNG?</h2>
+<p>JPG and PNG are built for different jobs. JPG is a lossy format tuned for photographs; PNG is lossless and tuned for sharp graphics. Converting a JPG to PNG does not make the photo look better, but it is useful in several real situations:</p>
+<ul>
+<li><strong>You are going to edit the image repeatedly.</strong> Each time a JPG is saved, it is compressed again and loses a little more detail. Working on a PNG copy stops that generational loss; you can export a final JPG at the end.</li>
+<li><strong>Software or a form requires PNG.</strong> Some design tools, app stores, game engines, icon generators and print services ask for PNG specifically.</li>
+<li><strong>You will add transparency later.</strong> After cutting out a subject in an editor, PNG keeps the transparent background; JPG cannot.</li>
+<li><strong>You need exact pixels</strong> for comparisons, test fixtures or machine-learning datasets, where further lossy compression would skew results.</li>
+</ul>
+
+<h2>What to expect from the file size</h2>
+<p>Because PNG keeps every pixel exactly, a converted photograph is typically several times larger than the original JPG. That is normal and not a sign that anything went wrong. If you only need a PNG for compatibility and file size matters, open the <em>PNG colours</em> menu and choose 256 colours: the image is reduced to an optimised palette, which shrinks the file a lot — although photos with smooth gradients can show some banding.</p>
+<p>For graphics that were wrongly saved as JPG — a logo, a chart, a screenshot — a PNG conversion combined with a palette can sometimes produce a file that is both smaller and cleaner, because flat colour areas compress very well losslessly. JPEG artefacts already baked in will remain, though.</p>
+
+<h2>How it works</h2>
+<p>Your browser decodes the JPG (applying its EXIF orientation so it stays upright), draws it onto an off-screen canvas and encodes a PNG from those pixels. In lossless mode the browser's built-in PNG encoder is used; with a colour palette, the open-source UPNG.js library is loaded to quantize the image. Everything happens on your device, and the resulting PNG contains no EXIF metadata.</p>
+
+<h2>Alternatives worth considering</h2>
+<p>If your goal is a smaller file for a website, PNG is rarely the answer for photos — <a href="/jpg-to-webp/">convert JPG to WebP</a> instead, or simply <a href="/compress-jpeg/">compress the JPEG</a>. If you need transparency and small size for the web, WebP supports both.</p>
+</section>

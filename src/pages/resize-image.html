@@ -1,0 +1,39 @@
+<!--{"title":"Resize Image Online — Change Image Size in Pixels or Percent | SnapShrink","description":"Resize JPG, PNG, WebP and HEIC images by pixels or percentage while keeping the aspect ratio. Batch resize and download as ZIP. Free, in your browser, no upload.","h1":"Resize images","short":"Resize Image","category":"edit","badge":"Resize","order":30,"blurb":"Set width, height or percent — aspect ratio kept.",
+"lead":"Change image dimensions by pixels or percentage — the aspect ratio is always kept, so nothing gets stretched. Resize a whole batch at once, privately in your browser.",
+"preset":{"out":"same","q":85,"colors":0,"resize":true,"mw":1200,"hint":"JPG, PNG, WebP, HEIC, GIF, BMP"},
+"related":["compress-jpeg","compress-png","jpg-to-webp","remove-exif","heic-to-jpg","index"],
+"faq":[["How do I resize an image without stretching it?","Enter only a width, only a height, or both. SnapShrink always keeps the original aspect ratio and fits the image inside the box you set, so it is never distorted. To crop to an exact aspect ratio you need a crop tool."],
+["Can I make an image larger?","Yes — tick 'Allow enlarging' or use a percentage above 100. Enlarging cannot add real detail, so the result will look softer. By default, images smaller than the target are left at their original size."],
+["Does resizing reduce file size?","Yes, usually a lot. File size grows roughly with the number of pixels, so halving both width and height leaves a quarter of the pixels and typically a much smaller file."],
+["What size should images be for the web, email or social media?","For web pages, match the largest size the image is displayed at, or 2x that for sharp high-density screens; 1200–2000 px wide covers most layouts. For email, 1200–1600 px on the long side is plenty. Social platforms resize uploads anyway; around 1080–2048 px on the long side is a sensible upload size."],
+["Does resizing change the DPI?","DPI is only a print setting stored in metadata; it has no effect on screens. What matters is the pixel count. For printing, about 300 pixels per inch of print size gives sharp results — for example 1800×1200 px for a 6×4 inch print."]]}-->
+<section class="article reveal">
+<h2>Three ways to resize</h2>
+<div class="cols">
+<div><h3>Pixels (max box)</h3><p>Set a maximum width and/or height. The image shrinks until it fits inside, keeping its proportions. Great for “no wider than 1200 px”.</p></div>
+<div><h3>Percentage</h3><p>Scale every image by the same factor — 50% halves width and height. Handy for batches of mixed sizes, such as retina screenshots.</p></div>
+<div><h3>Original size</h3><p>No resizing; use the tool purely to compress or convert.</p></div>
+</div>
+<p>Settings apply to every image in the batch, and changing them re-processes everything automatically. The result card shows the old and new dimensions, for example <code>4032×3024 → 1200×900</code>.</p>
+
+<h2>Pixels, aspect ratio and why images get blurry</h2>
+<p>A digital image is a grid of pixels. Its <strong>aspect ratio</strong> is width divided by height — 4:3 for most phone photos, 3:2 for many cameras, 16:9 for video frames. Resizing while keeping the ratio scales the picture evenly. Changing only one dimension independently would squash or stretch faces and circles, which is why this tool never does that.</p>
+<p>Making an image <strong>smaller</strong> is safe: pixels are averaged together and the picture usually looks sharper. SnapShrink scales large reductions down in stages, which avoids the jagged, shimmering look of a single big jump. Making an image <strong>larger</strong> has to invent pixels between existing ones, so edges become soft — no resizer can add detail that was never captured.</p>
+
+<h2>Common target sizes</h2>
+<table>
+<thead><tr><th>Purpose</th><th>Suggested size</th></tr></thead>
+<tbody>
+<tr><td>Blog or article image</td><td>1200–1600 px wide</td></tr>
+<tr><td>Full-width website hero</td><td>1920–2560 px wide</td></tr>
+<tr><td>Open Graph / link preview image</td><td>1200×630 px (crop to this ratio first)</td></tr>
+<tr><td>Email attachment or newsletter</td><td>1200–1600 px on the long side</td></tr>
+<tr><td>Online marketplace listing</td><td>Check the platform's minimum; 1600–2000 px is common</td></tr>
+<tr><td>6×4 inch print at 300 ppi</td><td>1800×1200 px</td></tr>
+</tbody>
+</table>
+<p>These are general starting points rather than rules; always check the exact requirements of the platform you are uploading to.</p>
+
+<h2>Resize and compress in one step</h2>
+<p>Resizing is the single most effective way to cut file size: a 12-megapixel phone photo resized to 1600 px wide keeps only around a fifth of its pixels. The output format defaults to the same as the input, and the quality slider applies to JPG and WebP output. Switch the output format to WebP for even smaller web images, or keep JPG for maximum compatibility. Re-encoding also removes EXIF metadata such as GPS location unless you choose to keep it.</p>
+</section>

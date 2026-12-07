@@ -1,0 +1,29 @@
+<!--{"title":"About SnapShrink — Private, Browser-Based Image Tools","description":"SnapShrink is a free set of image tools that compress, convert and resize pictures entirely in your browser. Learn how it works and why images are never uploaded.","h1":"About SnapShrink","short":"About","category":"info","order":90,
+"lead":"Free image tools that do the work on your device instead of someone else's server."}-->
+<section class="article">
+<h2>Why SnapShrink exists</h2>
+<p>Shrinking a photo for an email, converting an iPhone HEIC picture so a form will accept it, or stripping the location from a picture before posting it are small, everyday jobs. Most online tools that do them ask you to upload your images to a server first. That is slow on mobile connections, and it means handing personal photos, ID scans or client work to a service you know little about.</p>
+<p>Modern browsers already contain capable image decoders and encoders. SnapShrink uses them directly: the page downloads a small amount of JavaScript, and from then on every image is processed on your own phone, tablet or computer. There is no image upload, no account and no waiting in a queue.</p>
+
+<h2>How it works</h2>
+<ul>
+<li><strong>Decoding and encoding</strong> use the browser's built-in image engine and the Canvas API (in a Web Worker where supported, so the page stays responsive).</li>
+<li><strong>PNG colour reduction</strong> uses the open-source <a href="https://github.com/photopea/UPNG.js" rel="noopener">UPNG.js</a> library.</li>
+<li><strong>HEIC decoding</strong> uses the open-source <a href="https://github.com/alexcorvi/heic2any" rel="noopener">heic2any</a> library, based on libheif.</li>
+<li><strong>ZIP downloads</strong> are created with the open-source <a href="https://stuk.github.io/jszip/" rel="noopener">JSZip</a> library.</li>
+</ul>
+<p>These libraries are loaded from the jsDelivr CDN only when a feature needs them. They are code, not services: your images are never sent to them.</p>
+
+<h2>What we aim for</h2>
+<ul>
+<li><strong>Honest results.</strong> Each file shows its real before and after size. If a result is larger than the original, the tool says so instead of hiding it.</li>
+<li><strong>Useful explanations.</strong> Every tool page explains the format behind it — when JPG, PNG, WebP or HEIC is the right choice and what the settings actually do — so you can make good decisions, not just click a button.</li>
+<li><strong>Accessibility and speed.</strong> The site works with a keyboard and screen readers, respects reduced-motion settings and keeps its own code small.</li>
+</ul>
+
+<h2>How the site is funded</h2>
+<p>SnapShrink is free to use. It is supported by advertising served by Google AdSense. Ads never have access to your images, because the images never leave your device. See the <a href="/privacy-policy/">Privacy Policy</a> for details on cookies and advertising.</p>
+
+<h2>Feedback</h2>
+<p>Found a bug, a file that will not convert, or something unclear on a page? Please <a href="/contact/">get in touch</a> — reports with the browser and device you used are especially helpful.</p>
+</section>

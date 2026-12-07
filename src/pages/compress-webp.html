@@ -1,0 +1,37 @@
+<!--{"title":"Compress WebP Online — Reduce WebP Image Size Free | SnapShrink","description":"Compress WebP images or create smaller WebP files from JPG and PNG, right in your browser. Quality slider, resize, batch ZIP download. No upload, no sign-up.","h1":"Compress WebP images","short":"Compress WebP","category":"compress","badge":"WebP","order":12,"blurb":"Smaller WebP files for faster websites.",
+"lead":"Shrink WebP images for faster web pages, or turn JPG and PNG files into compact WebP. Pick a quality, compare the result and download — locally in your browser.",
+"preset":{"out":"webp","q":75,"hint":"WebP — also accepts JPG, PNG and HEIC"},
+"related":["jpg-to-webp","webp-to-jpg","webp-to-png","compress-jpeg","compress-png","resize-image"],
+"faq":[["Is WebP better than JPEG?","For web delivery, usually yes: WebP typically produces smaller files than JPEG at similar visual quality and also supports transparency. JPEG remains more compatible with older desktop software, printers and some upload forms, so keep a JPG version when compatibility matters."],
+["Does this tool keep WebP transparency?","Yes. Transparent areas in WebP and PNG inputs stay transparent in the WebP output. Only converting to JPG fills transparency with white."],
+["Can I compress animated WebP files?","No. The browser's image engine decodes only the first frame, so an animated WebP becomes a still image. Use a dedicated animation tool for animated files."],
+["Which browsers support WebP?","All current versions of Chrome, Edge, Firefox, Opera and Safari (Safari since version 14 on macOS Big Sur and iOS 14) display WebP. Some older Windows and Mac desktop apps still cannot open it."]]}-->
+<section class="article reveal">
+<h2>What makes WebP smaller</h2>
+<p>WebP is an image format developed by Google and based on the VP8 video codec. In lossy mode it predicts each block of pixels from its neighbours and stores only the difference, which handles smooth areas and gradients more efficiently than JPEG's fixed 8×8 blocks. It also has an in-loop filter that reduces the blocky look of heavy compression. Google's own published comparisons report lossy WebP files roughly 25–34% smaller than JPEG at equivalent quality; your results depend on the image, which is why the size is shown for every file.</p>
+<p>Unlike JPEG, lossy WebP can carry an alpha channel. That means a product cut-out or a logo with a soft shadow can be delivered as one small WebP instead of a large PNG.</p>
+
+<h2>Recommended settings</h2>
+<table>
+<thead><tr><th>Content</th><th>Quality</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>Photos for web pages</td><td>65–80</td><td>Combine with resizing to the displayed size</td></tr>
+<tr><td>Hero / full-width images</td><td>70–80</td><td>Export at up to 2× the CSS width for sharp retina display</td></tr>
+<tr><td>Thumbnails and cards</td><td>55–70</td><td>Small dimensions hide most artefacts</td></tr>
+<tr><td>Graphics with text</td><td>85–95</td><td>Or keep PNG if text must stay pixel-perfect</td></tr>
+</tbody>
+</table>
+
+<h2>Using WebP on your website</h2>
+<p>Every current browser displays WebP, so for most sites you can simply use the <code>.webp</code> file in an <code>&lt;img&gt;</code> tag. If you still need a fallback for very old browsers or email clients, the <code>&lt;picture&gt;</code> element lets the browser choose:</p>
+<p><code>&lt;picture&gt;&lt;source srcset="photo.webp" type="image/webp"&gt;&lt;img src="photo.jpg" alt="…" width="1200" height="800"&gt;&lt;/picture&gt;</code></p>
+<p>Always set <code>width</code> and <code>height</code> attributes (or a CSS aspect ratio) so the page does not jump while the image loads. Smaller images load sooner, which helps the Largest Contentful Paint metric that Google uses as part of its page experience signals.</p>
+
+<h2>Things to know before converting</h2>
+<ul>
+<li><strong>Re-compressing a WebP loses a little quality each time</strong>, just like JPEG. Start from the original JPG or PNG when you can.</li>
+<li><strong>Animated WebP is not supported</strong> here — only the first frame is kept.</li>
+<li><strong>Compatibility:</strong> some older desktop apps, print services and upload forms reject WebP. Use <a href="/webp-to-jpg/">WebP to JPG</a> or <a href="/webp-to-png/">WebP to PNG</a> when that happens.</li>
+<li><strong>Metadata is removed</strong> during re-encoding, which is usually what you want for web publishing.</li>
+</ul>
+</section>

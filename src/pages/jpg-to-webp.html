@@ -1,0 +1,31 @@
+<!--{"title":"JPG to WebP Converter — Convert JPEG to WebP Online Free | SnapShrink","description":"Convert JPG and PNG images to WebP in your browser for faster websites. Quality slider, resize, batch ZIP download. Free, private, nothing uploaded.","h1":"Convert JPG to WebP","short":"JPG to WebP","category":"convert","badge":"JPG→WebP","order":25,"blurb":"Lighter images for faster web pages.",
+"lead":"Convert JPEG and PNG images to WebP for lighter, faster web pages. See exactly how many kilobytes you save on every image.",
+"preset":{"out":"webp","q":80,"hint":"JPG, JPEG, PNG — also accepts HEIC, GIF and BMP"},
+"related":["compress-webp","webp-to-jpg","compress-jpeg","resize-image","png-to-jpg","compress-png"],
+"faq":[["How much smaller is WebP than JPG?","It varies with the image. Google's published comparisons found lossy WebP files about 25–34% smaller than JPEG at equivalent quality. Re-encoding an already heavily compressed JPG may save less, which is why SnapShrink shows the real size of each result."],
+["Can I convert PNG to WebP too?","Yes. Drop PNG files here as well. Transparency is kept, and for photos or complex graphics the WebP is usually much smaller than the PNG."],
+["Should I replace all JPGs on my website with WebP?","For pages viewed in browsers, WebP is supported by every current browser and is usually the better choice. Keep JPGs for downloads, email newsletters and anything that might be opened in older desktop software."],
+["What quality should I use for WebP?","75–80 is a good default for photos. WebP quality numbers are not identical to JPEG's, so compare visually with the before/after slider rather than matching numbers."]]}-->
+<section class="article reveal">
+<h2>Why switch to WebP</h2>
+<p>Images are usually the heaviest part of a web page. Serving them as WebP instead of JPEG or PNG reduces the bytes visitors download, which helps pages render sooner — particularly on mobile connections — and improves the Largest Contentful Paint (LCP) metric that is part of Google's Core Web Vitals. WebP also supports transparency in lossy mode, so cut-out product photos that previously had to be large PNGs can become small WebPs.</p>
+
+<h2>How to convert and publish</h2>
+<ol class="steps">
+<li><strong>Drop your JPG or PNG files</strong> into the box above. Each is converted locally to WebP at quality 80.</li>
+<li><strong>Resize to the displayed size.</strong> Under <em>Resize &amp; metadata</em>, set the maximum width your layout shows — for example 1600 px for a full-width image, or twice the CSS width for sharp high-density displays.</li>
+<li><strong>Tune quality.</strong> Move the slider and watch both the size and the before/after slider. Stop when you can no longer see a difference.</li>
+<li><strong>Download as ZIP</strong> and upload the WebP files to your site or CMS.</li>
+</ol>
+
+<h2>Serving WebP correctly</h2>
+<p>For modern browsers a plain <code>&lt;img src="photo.webp" width="1600" height="900" alt="…"&gt;</code> works. If you must support very old browsers, wrap it in <code>&lt;picture&gt;</code> with a JPG fallback. Always include width and height attributes so the browser reserves space and the layout does not shift as images load. Add <code>loading="lazy"</code> to images below the fold, but not to the main image at the top of the page.</p>
+<p>Many content management systems accept WebP uploads directly; WordPress has supported WebP since version 5.8. Some CDNs and image services can convert automatically, but converting yourself gives you full control over quality and avoids depending on a paid service.</p>
+
+<h2>What to keep in mind</h2>
+<ul>
+<li><strong>Convert from the highest-quality source</strong> available. Converting a heavily compressed JPG adds a second layer of loss.</li>
+<li><strong>Metadata is not copied.</strong> EXIF data such as camera details and GPS is dropped, which is usually desirable for publishing.</li>
+<li><strong>Keep the originals.</strong> WebP is great for delivery, but keep your master JPG or PNG files for editing and printing.</li>
+</ul>
+</section>

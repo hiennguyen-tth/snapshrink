@@ -1,0 +1,35 @@
+<!--{"title":"HEIC to JPG Converter — Convert iPhone Photos Free, No Upload | SnapShrink","description":"Convert HEIC and HEIF photos from your iPhone or iPad to JPG in your browser. Batch convert, choose quality, download as ZIP. Private: photos never leave your device.","h1":"Convert HEIC to JPG","short":"HEIC to JPG","category":"convert","badge":"HEIC","order":20,"blurb":"Open iPhone photos anywhere as JPG.",
+"lead":"Turn iPhone and iPad HEIC photos into JPGs that open on Windows, Android, websites and email — privately, right in your browser.",
+"preset":{"out":"jpeg","q":90,"accept":".heic,.heif,image/heic,image/heif,image/*","hint":"HEIC, HEIF — also accepts JPG, PNG and WebP"},
+"related":["compress-jpeg","remove-exif","resize-image","png-to-jpg","webp-to-jpg","index"],
+"faq":[["Why are my iPhone photos HEIC files?","Since iOS 11, iPhones save photos in HEIC (High Efficiency Image Container) by default when Settings > Camera > Formats is set to 'High Efficiency'. HEIC uses HEVC compression, so photos take roughly half the space of a comparable JPEG. The trade-off is compatibility: many Windows apps, Android apps and websites cannot open HEIC."],
+["How can I make my iPhone take JPG photos instead?","Open Settings > Camera > Formats and choose 'Most Compatible'. New photos are then saved as JPG. Existing photos stay HEIC. You can also set Settings > Photos > Transfer to Mac or PC to 'Automatic' so iOS converts photos to JPG when you copy them to a computer by cable."],
+["Will I lose quality converting HEIC to JPG?","A tiny amount, because JPEG is also lossy. At the default quality of 90 the difference is not visible. The JPG will usually be larger than the HEIC file, because JPEG compression is less efficient than HEVC."],
+["Is my photo's location data kept?","No. The converted JPG is a fresh image without EXIF metadata, so GPS location, camera model and capture time are not carried over. That is ideal for sharing, but keep the original HEIC if you want to preserve the date and place."],
+["Why does a HEIC file fail to convert?","Some HEIF variants, such as image sequences or files from certain Android phones and cameras, use features the decoder does not support, and damaged files cannot be decoded. Live Photos are converted as a still image. If one file fails, the others in the batch still convert."]]}-->
+<section class="article reveal">
+<h2>What is a HEIC file?</h2>
+<p>HEIC is Apple's name for images stored in the <strong>HEIF</strong> container (High Efficiency Image File Format) and compressed with <strong>HEVC</strong>, the same codec as H.265 video. Apple made it the default camera format with iOS 11 in 2017 because it stores a photo at similar visual quality in roughly half the space of a JPEG, and it can hold extras such as depth maps, multiple frames and wider colour.</p>
+<p>The catch is support. Safari and Apple apps handle HEIC natively, but many Windows programs need extra codecs, most web upload forms reject it, and most browsers other than Safari cannot display it at all. Converting to JPG gives you a file that opens literally everywhere.</p>
+
+<h2>How the conversion works</h2>
+<ol class="steps">
+<li><strong>Drop your HEIC files.</strong> When the first one arrives, SnapShrink downloads <em>heic2any</em>, an open-source HEIF decoder built on libheif compiled to run in the browser. It is fetched once from a CDN; your photos are not sent anywhere.</li>
+<li><strong>Decode.</strong> The decoder reads the primary image from the HEIC container and hands the pixels to the page.</li>
+<li><strong>Encode as JPG.</strong> The image is saved as JPEG at the quality you choose (90 by default), optionally resized. Files appear one by one with their new size.</li>
+<li><strong>Download</strong> each JPG, or all of them as a ZIP.</li>
+</ol>
+<p>Decoding HEIC in a browser is demanding: expect a second or two per 12-megapixel photo on a laptop, longer on an older phone. Large batches are processed one after another so the page stays usable.</p>
+
+<h2>Getting HEIC photos off your iPhone</h2>
+<ul>
+<li><strong>To a Windows PC by cable:</strong> on the iPhone, set Settings &gt; Photos &gt; Transfer to Mac or PC to <em>Automatic</em> and iOS converts to JPG during import. With <em>Keep Originals</em>, you get HEIC files — convert them here.</li>
+<li><strong>Via email or messaging:</strong> the iOS share sheet often converts to JPG automatically, but "send as file" options and cloud links usually keep HEIC.</li>
+<li><strong>From iCloud Photos on the web:</strong> downloads may arrive as HEIC depending on your settings.</li>
+<li><strong>On the iPhone itself:</strong> you can open this page in Safari, tap the drop area and choose photos from your library.</li>
+</ul>
+
+<h2>Choosing quality and size</h2>
+<p>For keeping or printing, use quality 90–95 at full size. For sharing or uploading, quality 75–85 with a maximum width of 2000–2500 pixels produces files well under 1 MB that still look excellent on any screen. Open <em>Resize &amp; metadata</em> above to set a limit.</p>
+<div class="callout"><p><strong>Privacy note:</strong> iPhone photos usually record where they were taken. The JPGs created here contain no EXIF metadata, so the location is not passed on. See <a href="/remove-exif/">Remove EXIF data</a> for more.</p></div>
+</section>

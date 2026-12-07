@@ -1,0 +1,32 @@
+<!--{"title":"Compress PNG Online — Reduce PNG Size, Keep Transparency | SnapShrink","description":"Compress PNG images in your browser with smart colour reduction (quantization). Keeps transparency, works in batches, downloads as ZIP. Free and private — no upload.","h1":"Compress PNG images","short":"Compress PNG","category":"compress","badge":"PNG","order":11,"blurb":"Colour reduction that keeps transparency intact.",
+"lead":"Make screenshots, logos and transparent graphics much lighter by reducing them to an optimised colour palette — transparency stays intact and nothing is uploaded.",
+"preset":{"out":"png","q":80,"colors":256,"hint":"PNG — also accepts JPG, WebP and HEIC"},
+"related":["compress-jpeg","compress-webp","png-to-jpg","webp-to-png","resize-image","index"],
+"faq":[["Is PNG compression lossless?","Standard PNG compression is lossless, but the lossless savings you can get by re-saving a PNG are usually small. The big reductions come from colour quantization: reducing the image to a palette of at most 256 colours. That step is lossy, but for screenshots, icons and flat graphics the difference is usually invisible. Choose 'Lossless' in the PNG colours menu if you need an exact copy."],
+["Will transparency be preserved?","Yes. The palette includes transparent and semi-transparent colours, so soft shadows and anti-aliased edges keep their alpha channel. Only converting to JPG removes transparency."],
+["Why is my compressed PNG still large?","Photographs and images with smooth gradients contain many thousands of distinct colours and do not suit PNG. If the image is a photo and needs no transparency, convert it to JPG or WebP instead — it will typically be several times smaller."],
+["How many colours should I choose?","Start with 256. Screenshots of apps and documents, diagrams and logos often look identical at 64–128 colours and become smaller still. If you see banding in gradients or speckled dithering, go back up."]]}-->
+<section class="article reveal">
+<h2>Why PNG files are big — and how to shrink them</h2>
+<p>PNG stores every pixel exactly, using lossless DEFLATE compression (the same algorithm as ZIP). That makes it perfect for sharp text, interface screenshots, line art and transparent logos, where JPEG would add blur and halos. The downside is size: a full-colour PNG keeps up to 16.7 million colours plus an alpha channel for every pixel, and lossless compression can only remove so much.</p>
+<p>The most effective way to make a PNG smaller is <strong>colour quantization</strong>. Instead of storing each pixel's full RGBA value, the image is converted to an indexed palette of up to 256 carefully chosen colours, and each pixel stores only a one-byte index into that palette. For images that really use only a modest number of colours — which describes most screenshots, charts, icons and illustrations — the result looks the same and is often less than half the original size.</p>
+
+<h2>How this PNG compressor works</h2>
+<p>SnapShrink decodes your image in the browser, then passes the pixels to <strong>UPNG.js</strong>, an open-source PNG encoder that picks an optimised palette (including semi-transparent colours) and writes a compact PNG. UPNG.js is loaded from a public CDN only when you actually compress a PNG; your image itself never leaves your device. Choose the number of colours in the <em>PNG colours</em> menu — or <em>Lossless</em> to keep every colour and only re-compress.</p>
+
+<h2>When PNG is the right format</h2>
+<ul>
+<li><strong>Screenshots and UI captures</strong> with text: PNG keeps letters crisp.</li>
+<li><strong>Logos, icons and illustrations</strong> with flat colours and sharp edges.</li>
+<li><strong>Anything that needs transparency</strong> and must open in older software that does not understand WebP.</li>
+<li><strong>Source files you will edit again</strong>, where repeated lossy saves would accumulate damage.</li>
+</ul>
+<p>For photographs, PNG is the wrong tool: even after quantization a photo PNG is usually larger than a good JPEG, and 256 colours can cause visible banding in skies and skin. Use <a href="/png-to-jpg/">PNG to JPG</a> or <a href="/compress-webp/">WebP</a> for those. If you need transparency <em>and</em> small size on a website, lossy WebP with alpha is usually the smallest option.</p>
+
+<h2>Getting the best result</h2>
+<ul>
+<li><strong>Resize first.</strong> Retina screenshots are often captured at twice the size you need. Halving the dimensions in <em>Resize &amp; metadata</em> removes three quarters of the pixels.</li>
+<li><strong>Try fewer colours.</strong> Step down from 256 to 128 or 64 and use the before/after slider to check gradients and anti-aliased text.</li>
+<li><strong>Watch for gradients.</strong> Large smooth gradients are the hardest case for a palette; if they band, use more colours or switch to WebP.</li>
+</ul>
+</section>

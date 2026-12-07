@@ -1,0 +1,38 @@
+<!--{"title":"Image Compressor — Compress JPG, PNG, WebP & HEIC Online Free | SnapShrink","description":"Free online image compressor that works in your browser. Shrink JPG, PNG, WebP and HEIC photos, convert formats and resize in batches — your images are never uploaded.","h1":"Compress images without uploading them","short":"Image Compressor","category":"info","order":0,
+"lead":"Drop photos, screenshots or iPhone HEIC files and get smaller JPG, PNG or WebP versions in seconds. Everything runs on your own device, so even private pictures stay private.",
+"preset":{"out":"same","q":75,"colors":256},
+"faq":[["Are my images uploaded to a server?","No. SnapShrink decodes and re-encodes your images with your browser's own image engine, inside a background worker on your device. There is no upload step and no server that receives your files. You can load the page, switch off Wi-Fi and it keeps working (HEIC decoding, PNG colour reduction and ZIP downloads need a one-time download of a helper library, which contains no data about you)."],
+["How much smaller will my images get?","It depends on the source. A photo straight from a phone or camera saved at high quality often shrinks by half or more at quality 70–80 with no difference you can see at normal viewing size. A JPEG that was already compressed by a website or messaging app may barely shrink, and SnapShrink tells you when the result is larger than the original."],
+["What quality setting should I use?","For photos, 70–80 is the usual sweet spot: small files without visible artefacts. Go to 85–90 for prints or images you will edit again, and 50–65 for thumbnails. Use the before/after slider to check edges, skies and skin tones at the setting you choose."],
+["Is there a file size or file count limit?","There is no artificial limit. The practical limit is your device's memory: very large images (for example 50+ megapixels) can be slow on older phones. Batches of dozens of photos work fine on a typical laptop, and you can download them all as one ZIP."],
+["Which browsers are supported?","Current versions of Chrome, Edge, Firefox and Safari on desktop and mobile. AVIF output appears only if your browser can encode AVIF; otherwise the option is hidden."]]}-->
+<section class="reveal">
+<h2>Pick a tool for the job</h2>
+<p class="muted">Every tool uses the same fast, private engine — each one is simply preset for a specific task, with advice for that format.</p>
+{{TOOLGRID}}
+</section>
+
+<section class="article reveal">
+<h2>How SnapShrink compresses images in your browser</h2>
+<ol class="steps">
+<li><strong>Decode.</strong> Your browser opens the file exactly as it would to display it, including the EXIF orientation so portrait phone photos stay upright. iPhone HEIC files are first decoded by an open-source HEIF decoder that is downloaded only when you drop one.</li>
+<li><strong>Resize (optional).</strong> If you set a maximum width/height or a percentage, the image is scaled down in steps for sharper results than a single large jump.</li>
+<li><strong>Re-encode.</strong> The pixels are encoded again as JPG, WebP or AVIF at the quality you choose, or as PNG — either lossless or reduced to a palette of up to 256 colours, which is where most PNG savings come from.</li>
+<li><strong>Compare and download.</strong> Each file shows its old and new size. Drag the before/after slider to inspect detail, then download single files or everything as a ZIP.</li>
+</ol>
+<p>The work happens in a Web Worker, a background thread, so the page stays responsive while large batches are processed. Moving the quality slider re-encodes every file automatically, so you can find the smallest setting that still looks right.</p>
+
+<h2>Which format should you choose?</h2>
+<div class="cols">
+<div><h3>JPG</h3><p>The universal choice for photographs. Works everywhere — email, Word, every website and printer. No transparency.</p></div>
+<div><h3>WebP</h3><p>Usually noticeably smaller than JPG at the same visual quality and supports transparency. Ideal for websites; some older desktop apps cannot open it.</p></div>
+<div><h3>PNG</h3><p>Lossless and sharp for screenshots, logos, diagrams and anything with text or transparency. Large for photos.</p></div>
+</div>
+<p>A simple rule: <strong>photos → JPG or WebP; graphics, screenshots and transparency → PNG or WebP</strong>. If you just need a picture to fit under an upload limit, compressing a JPG to quality 70–80 and limiting the long side to about 2000 pixels solves most problems.</p>
+
+<h2>Why compress images at all?</h2>
+<p>Modern phone cameras produce photos of 3–8 MB and 12 megapixels or more — far more detail than a screen, an email or a web page needs. Oversized images slow down websites (images are often the largest part of a page's weight and affect Google's Core Web Vitals), fill up cloud storage and hit attachment limits on email and forms. Compressing and resizing keeps the picture looking the same at the size people actually view it, while cutting the file to a fraction.</p>
+
+<h2>Private by design</h2>
+<p>Many online compressors upload your files to a server, process them there and keep them for some time. SnapShrink does not have a server-side image service at all: the code that compresses your images is downloaded to your browser and runs there. That makes it suitable for ID scans, documents, family photos and client work. You can verify it yourself by opening your browser's developer tools, switching to the Network tab and watching: no request carries your image.</p>
+</section>

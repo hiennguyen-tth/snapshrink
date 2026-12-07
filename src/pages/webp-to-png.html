@@ -1,0 +1,27 @@
+<!--{"title":"WebP to PNG Converter — Convert WebP to PNG, Keep Transparency | SnapShrink","description":"Convert WebP to PNG in your browser with transparency preserved. Lossless output, batch conversion and ZIP download. Free, private, no upload.","h1":"Convert WebP to PNG","short":"WebP to PNG","category":"convert","badge":"WebP→PNG","order":24,"blurb":"Keep transparency, open in any editor.",
+"lead":"Convert WebP images to PNG while keeping transparent backgrounds — perfect for logos, stickers and graphics you need to edit or reuse.",
+"preset":{"out":"png","q":90,"colors":0,"hint":"WebP — also accepts JPG, HEIC, GIF and BMP"},
+"related":["webp-to-jpg","compress-png","jpg-to-webp","compress-webp","png-to-jpg","jpg-to-png"],
+"faq":[["Does WebP to PNG keep transparency?","Yes. PNG supports a full alpha channel, so transparent and semi-transparent areas of the WebP stay exactly as they are."],
+["Why is the PNG bigger than the WebP?","PNG is lossless, while most WebP images on the web are lossy. Storing the decoded pixels without loss takes more space. Choose 256 colours in the PNG colours menu for a much smaller file if the image is a graphic."],
+["Is any quality lost?","No further quality is lost: in lossless mode the PNG stores the decoded WebP pixels exactly. Any compression artefacts already present in the WebP remain."],
+["Can I convert a WebP sticker or emoji?","Yes, static WebP stickers convert fine and keep their transparent background. Animated stickers are converted using the first frame only."]]}-->
+<section class="article reveal">
+<h2>When to choose PNG over JPG</h2>
+<p>WebP files often contain graphics rather than photos: logos, icons, product cut-outs, messaging-app stickers, illustrations with transparent backgrounds. Converting these to JPG would fill the background with white and soften edges. PNG keeps both the alpha channel and the exact pixels, which makes it the right target whenever you need to place the image over other content, edit it in a design tool, or upload it somewhere that does not accept WebP.</p>
+
+<h2>How it works</h2>
+<p>Your browser decodes the WebP, draws it onto an off-screen canvas that keeps transparency, and encodes a PNG. In the default lossless mode, the browser's own PNG encoder is used, so every decoded pixel and alpha value is preserved. If you choose a colour count in the <em>PNG colours</em> menu, the open-source UPNG.js library quantizes the image to an optimised palette — including semi-transparent colours — for a much smaller file.</p>
+
+<h2>File size expectations</h2>
+<p>Expect the PNG to be larger than the WebP, sometimes by a lot for photographic content. That is the price of lossless storage. For flat graphics and stickers, the 256-colour option often produces a PNG close to the WebP's size with no visible difference. For photos without transparency, <a href="/webp-to-jpg/">WebP to JPG</a> will be far smaller.</p>
+
+<h2>Common uses</h2>
+<ul>
+<li><strong>Editing:</strong> older versions of popular editors and many online design tools import PNG but not WebP.</li>
+<li><strong>Presentations and documents:</strong> PowerPoint, Keynote and Word handle PNG with transparency reliably.</li>
+<li><strong>Print and merch:</strong> print-on-demand services commonly require PNG with a transparent background.</li>
+<li><strong>Development:</strong> some build tools, icon generators and game engines expect PNG sources.</li>
+</ul>
+<p>All conversion happens locally. Your files are never uploaded, and the PNG contains no metadata from the original.</p>
+</section>
